@@ -143,3 +143,33 @@ Open an issue or a pull request, or find me on X at [@exploraX_](https://x.com/e
 ## License
 
 [MIT License](LICENSE) · Copyright (c) 2026 exploraX
+
+
+## Git Workflow
+
+cinematic-skill uses trunk-based development with short-lived feature branches.
+
+### Branch Naming
+```
+feat/JIRA-123-add-export
+bug/JIRA-124-fix-crash
+refactor/cleanup-auth
+chore/deps-bump
+```
+
+### Commit Messages (Conventional)
+```
+feat(api): add export to CSV endpoint
+fix(auth): prevent null token crash
+refactor(core): extract Repository interface
+chore: bump Spring Boot to 3.2
+```
+
+### PR Requirements
+- Must be up-to-date with `main` (merge or rebase)
+- All CI checks green
+- At least 1 approving review
+- No unresolved conversations
+
+### Merge Strategy
+Squash + merge — clean history on `main`.
