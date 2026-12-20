@@ -173,3 +173,24 @@ chore: bump Spring Boot to 3.2
 
 ### Merge Strategy
 Squash + merge — clean history on `main`.
+
+
+## Database Schema
+
+```mermaid
+erdDiagram
+  Item ||--o{ Tag : has
+  Item ||--o{ ItemHistory : records
+  Tag ||--o{ Item : tagged
+  ItemHistory }o--|| Item : of
+```
+
+### Tables
+| Table | Columns | Purpose |
+|-------|---------|---------|
+| `items` | id, name, status, created_at | Main entities |
+| `tags` | id, name, color | Labels/metadata |
+| `items_tags` | item_id, tag_id | Many-to-many join |
+
+### Flyway migrations
+All schema changes via Flyway — files in `src/main/resources/db/migration/`
