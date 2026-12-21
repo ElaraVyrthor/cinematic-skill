@@ -194,3 +194,26 @@ erdDiagram
 
 ### Flyway migrations
 All schema changes via Flyway — files in `src/main/resources/db/migration/`
+
+
+## Quick Example
+
+Here is the classic "Hello cinematic-skill" in under 10 lines:
+
+```java
+@RestController
+public class HelloController {
+    private final cinematic-skillClient cinematic-skill;
+
+    public HelloController(cinematic-skillClient cinematic-skill) {
+        this.cinematic-skill = cinematic-skill;
+    }
+
+    @GetMapping("/hello/{name}")
+    public Greeting hello(@PathVariable String name) {
+        return cinematic-skill.greet(name);
+    }
+}
+```
+
+Build, run, and open `http://localhost:8080/hello/world` — done!
