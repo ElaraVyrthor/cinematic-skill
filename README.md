@@ -217,3 +217,10 @@ public class HelloController {
 ```
 
 Build, run, and open `http://localhost:8080/hello/world` — done!
+
+
+## ✨ Contributors
+Thanks to all people who contributed to this project!
+[![Contributors](https://contrib.rocks/image?repo=ElaraVyrthor/cinematic-skill)](https://github.com/ElaraVyrthor/cinematic-skill/graphs/contributors)
+## 📄 License
+MIT
